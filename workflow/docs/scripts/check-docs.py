@@ -225,12 +225,12 @@ class Checker:
                 self.add("error", "NOTE-NAME", doc.rel, None,
                          "文件名应为 debug-NNN-主题.md 或 note-NNN-主题.md（AGENTS.md 第 2 节）")
             else:
-                num = m.group(2)
-                if num in seen:
+                key = (kind, m.group(2))
+                if key in seen:
                     self.add("error", "NOTE-DUP", doc.rel, None,
-                             "编号 {} 与 {} 重复；Debug 与 Note 共用一个编号序列".format(num, seen[num]))
+                             "编号 {}-{} 与 {} 重复；Debug 与 Note 各自独立编号".format(kind, m.group(2), seen[key]))
                 else:
-                    seen[num] = doc.rel
+                    seen[key] = doc.rel
             status = None
             if kind == "debug":
                 line, value = doc.field(STATUS_RE)

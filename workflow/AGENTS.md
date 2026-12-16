@@ -2,7 +2,7 @@
 
 > 适用范围：本仓库。本文仅规定通用 Agent 开发工作流；项目专属约束统一放在 `docs/project-rules.md`。
 >
-> 工作流版本：26.1128.2，来源：https://github.com/keeshow/file-based-workflow
+> 工作流版本：26.1215.1，来源：https://github.com/keeshow/file-based-workflow
 
 ## 1. 基本原则
 
@@ -38,7 +38,7 @@ project/
 - `docs/project-rules.md`：当前项目长期有效的工作范围、编码规范、架构约束及工具/构建/硬件操作限制；可不存在。
 - `docs/handoff.md`：项目当前状态和交接快照，不是流水账。
 - `docs/tasks/`：任务目标、范围、计划、验收标准及结果。`docs/tasks/README.md` 为任务总览，每个 Task 一行，记录编号、标题链接和状态。
-- `docs/notes/`：排查记录（`debug-NNN-主题.md`）与专题笔记（`note-NNN-主题.md`），两者共用一个编号序列，编号唯一、稳定；生成条件及权限见第 6 节。`docs/notes/README.md` 为索引，每份 Debug 或 Note 一行，记录文档链接、类型、状态和关联 Task。
+- `docs/notes/`：排查记录（`debug-NNN-主题.md`）与专题笔记（`note-NNN-主题.md`），两者各自独立编号，同类编号唯一、稳定；生成条件及权限见第 6 节。`docs/notes/README.md` 为索引，每份 Debug 或 Note 一行，记录文档链接、类型、状态和关联 Task。
 - `docs/references/`：原始参考资料及来源、版本信息；分析结论维护在相关 Task、Debug 或已有技术文档中。
 - `docs/README.md`：重要文档及上述索引的链接与用途说明，不写状态或进展。
 - `docs/guides/`：Task、Handoff、Debug、Note 及文档维护的具体写法，以及文档校验的运行说明，在各节指明的时机阅读。

@@ -1,5 +1,14 @@
 # 版本变更记录
 
+## [26.1215.1](https://github.com/keeshow/file-based-workflow/tree/26.1215.1)
+
+在实际项目中发现 Debug 与 Note 共用一个编号序列，两类编号交错，不便看出各有多少篇。
+
+- Debug 与 Note 改为各自独立编号，各从 `001` 开始，新建时取同类现有最大编号加一。
+- 校验脚本按“类型 + 编号”检查重复，`debug-001` 与 `note-001` 可以同时存在。
+- 已有项目中共用序列的文档保持原编号，不需要改名。
+- 已引入的项目替换 `AGENTS.md`、`docs/guides/notes.md`、`docs/guides/check.md` 和 `docs/scripts/check-docs.py`，并更新工作流版本。
+
 ## [26.1128.2](https://github.com/keeshow/file-based-workflow/tree/26.1128.2)
 
 在测试项目中用 Skill 从 26.1127.7 升级到 26.1128.1 时，Agent 不确定如何把项目对 `AGENTS.md` 的修改合并进新版、升级后是否要运行文档校验，合并时还一度混用了 CRLF 和 LF。

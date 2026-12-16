@@ -29,7 +29,7 @@
 | 代码 | 级别 | 内容 |
 | --- | --- | --- |
 | `TASK-NAME`、`NOTE-NAME` | 错误 | 文件名不符合 `NNN-名称.md`、`debug-NNN-主题.md`、`note-NNN-主题.md` |
-| `TASK-DUP`、`NOTE-DUP` | 错误 | 编号重复；Debug 与 Note 共用一个编号序列 |
+| `TASK-DUP`、`NOTE-DUP` | 错误 | 编号重复；Debug 与 Note 各自独立编号，只在同类之间检查重复 |
 | `TASK-STATUS`、`DEBUG-STATUS` | 错误 | 缺少状态行，或状态值不在 `AGENTS.md` 规定的范围内 |
 | `NOTE-AUTH` | 错误 | Note 缺少“授权：”行 |
 | `TASK-INDEX`、`NOTE-INDEX` | 错误 | 文档未列入索引、索引重复列出，或索引中的状态与文档不一致 |
